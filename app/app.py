@@ -14,6 +14,4 @@ def index():
 
 @app.get("/health")
 def health():
-    if os.environ.get("LAB_TEST_HEALTH_FAIL") == "1":
-        return jsonify(status="error"), 500
     return jsonify(status="ok")
