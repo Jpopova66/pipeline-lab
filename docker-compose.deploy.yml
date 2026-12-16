@@ -1,0 +1,7 @@
+services:
+  app:
+    image: localhost:18081/docker-release-local/pipeline-lab:${APP_TAG:-1.0.1}
+    container_name: pipeline-release-app
+    ports:
+      - "8080:8000"
+    restart: unless-stopped
