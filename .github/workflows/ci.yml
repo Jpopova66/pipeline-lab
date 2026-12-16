@@ -81,6 +81,8 @@ jobs:
           exit-code: '1'
           severity: CRITICAL,HIGH
           skip-setup-trivy: true
+          ignore-unfixed: true
+          trivyignores: .trivyignore
       - uses: actions/upload-artifact@v4
         if: always()
         with:

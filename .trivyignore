@@ -1,0 +1,3 @@
+# No CVE exclusions. Fix available issues in app/Dockerfile.
+# Unfixed HIGH/CRITICAL remain in the full JSON report; the gate uses ignore-unfixed.
+# Review after base-image/dependency updates; next review: 2027-01-16.
