@@ -1,0 +1,34 @@
+[
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/list.manifest.json",
+    "type": "file",
+    "size": 856,
+    "created": "2026-12-16T06:24:25.726Z",
+    "modified": "2026-12-16T06:24:25.726Z",
+    "sha1": "34294369f7268d2bb597a1c380913bcbf9a129ae",
+    "sha256": "6f4aebc5970f742718d13b5f2df0d4f482e23d592c33ae30765bc822d752dfdd",
+    "md5": "1fc01627bea5bb19fac835452d49b1c9",
+    "props": {
+      "artifactory.content-type": [
+        "application/vnd.oci.image.index.v1+json"
+      ],
+      "docker.manifest": [
+        "0.1.0"
+      ],
+      "docker.manifest.digest": [
+        "sha256:6f4aebc5970f742718d13b5f2df0d4f482e23d592c33ae30765bc822d752dfdd"
+      ],
+      "docker.manifest.type": [
+        "application/vnd.oci.image.index.v1+json"
+      ],
+      "docker.repoName": [
+        "pipeline-lab"
+      ],
+      "sha256": [
+        "6f4aebc5970f742718d13b5f2df0d4f482e23d592c33ae30765bc822d752dfdd"
+      ]
+    }
+  }
+]
+09:24:26 [Info] Searching artifacts...
+09:24:27 [Info] Found 1 artifact.

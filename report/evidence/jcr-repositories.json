@@ -1,0 +1,22 @@
+[
+  {
+    "key": "docker-release-local",
+    "type": "LOCAL",
+    "packageType": "Docker"
+  },
+  {
+    "key": "docker-staging-local",
+    "type": "LOCAL",
+    "packageType": "Docker"
+  },
+  {
+    "key": "docker-ghcr",
+    "type": "REMOTE",
+    "packageType": "Docker"
+  },
+  {
+    "key": "docker",
+    "type": "VIRTUAL",
+    "packageType": "Docker"
+  }
+]

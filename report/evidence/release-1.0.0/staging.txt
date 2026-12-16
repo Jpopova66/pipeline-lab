@@ -1,0 +1,71 @@
+1.0.0: Pulling from docker/jpopova66/pipeline-lab
+c30bfc6354ff: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+40748add9f4f: Pulling fs layer
+286d8c291daa: Pulling fs layer
+2fafdf751a4e: Pulling fs layer
+382b99fed0f8: Pulling fs layer
+09e24fedb07e: Pulling fs layer
+dcf5c1105bbe: Pulling fs layer
+30cf67d7101c: Already exists
+e3e428093f5e: Already exists
+40748add9f4f: Already exists
+09e24fedb07e: Already exists
+c30bfc6354ff: Already exists
+2fafdf751a4e: Already exists
+382b99fed0f8: Already exists
+dcf5c1105bbe: Already exists
+286d8c291daa: Already exists
+44136fa355b3: Already exists
+09e24fedb07e: Pull complete
+c30bfc6354ff: Pull complete
+2fafdf751a4e: Pull complete
+382b99fed0f8: Pull complete
+dcf5c1105bbe: Pull complete
+b1ea159e36e6: Download complete
+Digest: sha256:29a9df9f17ceac959fe7cb21a74893571d9922d091e369c16695b52f9285a756
+Status: Downloaded newer image for localhost:18081/docker/jpopova66/pipeline-lab:1.0.0
+localhost:18081/docker/jpopova66/pipeline-lab:1.0.0
+The push refers to repository [localhost:18081/docker-staging-local/pipeline-lab]
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+b1ea159e36e6: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+b1ea159e36e6: Waiting
+30cf67d7101c: Waiting
+b1ea159e36e6: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+b1ea159e36e6: Waiting
+30cf67d7101c: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+b1ea159e36e6: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+b1ea159e36e6: Waiting
+dcf5c1105bbe: Waiting
+09e24fedb07e: Waiting
+30cf67d7101c: Layer already exists
+44136fa355b3: Already exists
+40748add9f4f: Layer already exists
+b1ea159e36e6: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+e3e428093f5e: Layer already exists
+286d8c291daa: Layer already exists
+dcf5c1105bbe: Layer already exists
+09e24fedb07e: Layer already exists
+2fafdf751a4e: Layer already exists
+382b99fed0f8: Layer already exists
+c30bfc6354ff: Layer already exists
+b1ea159e36e6: Already exists
+1.0.0: digest: sha256:29a9df9f17ceac959fe7cb21a74893571d9922d091e369c16695b52f9285a756 size: 856

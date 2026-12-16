@@ -1,0 +1,66 @@
+1.0.1: Pulling from docker/jpopova66/pipeline-lab
+56d0024b8156: Pulling fs layer
+2fafdf751a4e: Pulling fs layer
+286d8c291daa: Pulling fs layer
+09e24fedb07e: Pulling fs layer
+382b99fed0f8: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+40748add9f4f: Pulling fs layer
+dcf5c1105bbe: Pulling fs layer
+44136fa355b3: Already exists
+09e24fedb07e: Already exists
+382b99fed0f8: Already exists
+286d8c291daa: Already exists
+e3e428093f5e: Already exists
+40748add9f4f: Already exists
+2fafdf751a4e: Already exists
+30cf67d7101c: Already exists
+dcf5c1105bbe: Already exists
+56d0024b8156: Download complete
+56d0024b8156: Pull complete
+0d893bc0da7a: Download complete
+Digest: sha256:4bf73b82364c701e6cbba92c93bf916a348359afb08c1f8b56e6667da7baf070
+Status: Downloaded newer image for localhost:18081/docker/jpopova66/pipeline-lab:1.0.1
+localhost:18081/docker/jpopova66/pipeline-lab:1.0.1
+The push refers to repository [localhost:18081/docker-staging-local/pipeline-lab]
+30cf67d7101c: Waiting
+0d893bc0da7a: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+0d893bc0da7a: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+0d893bc0da7a: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+0d893bc0da7a: Waiting
+30cf67d7101c: Waiting
+0d893bc0da7a: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Waiting
+0d893bc0da7a: Waiting
+44136fa355b3: Waiting
+40748add9f4f: Waiting
+30cf67d7101c: Layer already exists
+0d893bc0da7a: Already exists
+44136fa355b3: Already exists
+40748add9f4f: Layer already exists
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+dcf5c1105bbe: Waiting
+09e24fedb07e: Waiting
+09e24fedb07e: Layer already exists
+2fafdf751a4e: Layer already exists
+382b99fed0f8: Layer already exists
+56d0024b8156: Layer already exists
+e3e428093f5e: Layer already exists
+286d8c291daa: Layer already exists
+dcf5c1105bbe: Layer already exists
+1.0.1: digest: sha256:4bf73b82364c701e6cbba92c93bf916a348359afb08c1f8b56e6667da7baf070 size: 856

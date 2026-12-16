@@ -1,0 +1,10 @@
+2026-12-16T06:09:31.7791095Z Total: 9 (HIGH: 9, CRITICAL: 0)
+2026-12-16T06:09:31.7794023Z │ libc-bin                │ CVE-2026-136270 │ HIGH     │ fixed  │ 2.41-12+deb13u5   │ 2.41-12+deb13u6      │ glibc: Privilege escalation in AT_SECURE programs using      │
+2026-12-16T06:09:31.7799156Z │ libssl3t64              │ CVE-2026-107494 │          │        │ 3.5.9-1~deb13u1   │ 3.5.10-1~deb13u1     │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+2026-12-16T06:09:31.7801584Z │                         │ CVE-2026-124709 │          │        │                   │                      │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+2026-12-16T06:09:31.7804460Z │ libzstd1                │ CVE-2026-124851 │          │        │ 1.5.7+dfsg-1      │ 1.5.7+dfsg-1+deb13u1 │ zstd: Zstandard Information Disclosure via Uninitialized     │
+2026-12-16T06:09:31.7807322Z │ openssl                 │ CVE-2026-107494 │          │        │ 3.5.9-1~deb13u1   │ 3.5.10-1~deb13u1     │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+2026-12-16T06:09:31.7809755Z │                         │ CVE-2026-124709 │          │        │                   │                      │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+2026-12-16T06:09:31.7812683Z │ openssl-provider-legacy │ CVE-2026-107494 │          │        │                   │                      │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+2026-12-16T06:09:31.7816419Z │                         │ CVE-2026-124709 │          │        │                   │                      │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+2026-12-16T06:09:31.7828560Z ##[error]Process completed with exit code 1.

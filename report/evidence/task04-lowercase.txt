@@ -1,0 +1,2 @@
+2026-12-16T06:05:47.8526912Z ERROR: failed to build: invalid tag "ghcr.io/Jpopova66/DEMO-APP:b0f6e28f007429ec34f95cbd319296fd37632558": repository name must be lowercase
+2026-12-16T06:05:47.8581377Z ##[error]Process completed with exit code 1.

@@ -1,0 +1,28 @@
+2026-12-16T06:18:24.2500554Z 3c4ca5b7c384: Download complete
+2026-12-16T06:18:25.1500855Z 30cf67d7101c: Pull complete
+2026-12-16T06:18:25.8698935Z [36;1mdocker run -d --name smoke -p 8000:8000 -e LAB_TEST_HEALTH_FAIL=1 "$IMAGE"[0m
+2026-12-16T06:18:28.4871243Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:30.4908676Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:32.4944729Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:34.4981848Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:36.5019086Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:38.5055860Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:40.5092228Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:42.5130949Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:44.5155454Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:46.5192830Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:48.5229891Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:50.5268036Z curl: (22) The requested URL returned error: 500
+2026-12-16T06:18:50.5297449Z ##[error]Process completed with exit code 22.
+2026-12-16T06:18:50.5697910Z 172.17.0.1 - - [16/Dec/2026 06:18:28] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5698565Z 172.17.0.1 - - [16/Dec/2026 06:18:30] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5699350Z 172.17.0.1 - - [16/Dec/2026 06:18:32] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5699985Z 172.17.0.1 - - [16/Dec/2026 06:18:34] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5700578Z 172.17.0.1 - - [16/Dec/2026 06:18:36] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5701166Z 172.17.0.1 - - [16/Dec/2026 06:18:38] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5701824Z 172.17.0.1 - - [16/Dec/2026 06:18:40] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5702920Z 172.17.0.1 - - [16/Dec/2026 06:18:42] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5703687Z 172.17.0.1 - - [16/Dec/2026 06:18:44] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5704281Z 172.17.0.1 - - [16/Dec/2026 06:18:46] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5704839Z 172.17.0.1 - - [16/Dec/2026 06:18:48] "[35m[1mGET /health HTTP/1.1[0m" 500 -
+2026-12-16T06:18:50.5705505Z 172.17.0.1 - - [16/Dec/2026 06:18:50] "[35m[1mGET /health HTTP/1.1[0m" 500 -

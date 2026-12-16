@@ -1,0 +1,81 @@
+0.1.0: Pulling from docker/jpopova66/pipeline-lab
+c30bfc6354ff: Pulling fs layer
+286d8c291daa: Pulling fs layer
+382b99fed0f8: Pulling fs layer
+dcf5c1105bbe: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+2fafdf751a4e: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+40748add9f4f: Pulling fs layer
+09e24fedb07e: Pulling fs layer
+44136fa355b3: Already exists
+e3e428093f5e: Already exists
+40748add9f4f: Already exists
+30cf67d7101c: Already exists
+286d8c291daa: Already exists
+b02d8ee8ac94: Download complete
+2fafdf751a4e: Download complete
+382b99fed0f8: Download complete
+c30bfc6354ff: Download complete
+dcf5c1105bbe: Download complete
+dcf5c1105bbe: Pull complete
+09e24fedb07e: Download complete
+09e24fedb07e: Pull complete
+2fafdf751a4e: Pull complete
+382b99fed0f8: Pull complete
+c30bfc6354ff: Pull complete
+Digest: sha256:6f4aebc5970f742718d13b5f2df0d4f482e23d592c33ae30765bc822d752dfdd
+Status: Downloaded newer image for localhost:18081/docker/jpopova66/pipeline-lab:0.1.0
+localhost:18081/docker/jpopova66/pipeline-lab:0.1.0
+The push refers to repository [localhost:18081/docker-staging-local/pipeline-lab]
+30cf67d7101c: Waiting
+b02d8ee8ac94: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+30cf67d7101c: Waiting
+b02d8ee8ac94: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+30cf67d7101c: Waiting
+b02d8ee8ac94: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+30cf67d7101c: Waiting
+b02d8ee8ac94: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+30cf67d7101c: Waiting
+b02d8ee8ac94: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+30cf67d7101c: Waiting
+b02d8ee8ac94: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+30cf67d7101c: Waiting
+b02d8ee8ac94: Waiting
+40748add9f4f: Waiting
+44136fa355b3: Waiting
+dcf5c1105bbe: Waiting
+30cf67d7101c: Waiting
+b02d8ee8ac94: Already exists
+40748add9f4f: Layer already exists
+44136fa355b3: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+44136fa355b3: Waiting
+e3e428093f5e: Waiting
+286d8c291daa: Waiting
+dcf5c1105bbe: Layer already exists
+30cf67d7101c: Waiting
+09e24fedb07e: Waiting
+09e24fedb07e: Layer already exists
+2fafdf751a4e: Layer already exists
+382b99fed0f8: Waiting
+382b99fed0f8: Layer already exists
+c30bfc6354ff: Layer already exists
+30cf67d7101c: Pushed
+44136fa355b3: Pushed
+e3e428093f5e: Pushed
+286d8c291daa: Pushed
+0.1.0: digest: sha256:6f4aebc5970f742718d13b5f2df0d4f482e23d592c33ae30765bc822d752dfdd size: 856

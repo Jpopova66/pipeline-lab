@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "rollback": true,
+  "seconds": 4.775,
+  "health": {
+    "status": "ok"
+  },
+  "index": {
+    "service": "demo-app",
+    "version": "1.0.0"
+  },
+  "compose_ps": "NAME                   IMAGE                                                     COMMAND                  SERVICE   CREATED         STATUS        PORTS\npipeline-release-app   localhost:18081/docker-release-local/pipeline-lab:1.0.0   \"python -m flask --a…\"   app       5 seconds ago   Up 1 second   0.0.0.0:8080->8000/tcp, [::]:8080->8000/tcp\n",
+  "command": "APP_TAG=1.0.0 docker compose -p hse-pipeline-release -f docker-compose.deploy.yml up -d",
+  "rebuilt": false
+}

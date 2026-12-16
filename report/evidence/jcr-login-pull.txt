@@ -1,0 +1,31 @@
+docker login localhost:18081 --password-stdin
+Login Succeeded
+latest: Pulling from docker/jpopova66/pipeline-lab
+40748add9f4f: Pulling fs layer
+3c4ca5b7c384: Pulling fs layer
+30cf67d7101c: Pulling fs layer
+e3e428093f5e: Pulling fs layer
+286d8c291daa: Pulling fs layer
+6dc51f8f096d: Pulling fs layer
+95f73b70c07c: Pulling fs layer
+9a39e3f30dcf: Pulling fs layer
+02cd91caaa7c: Pulling fs layer
+44136fa355b3: Already exists
+30cf67d7101c: Already exists
+e3e428093f5e: Already exists
+40748add9f4f: Already exists
+286d8c291daa: Already exists
+95f73b70c07c: Download complete
+3c4ca5b7c384: Download complete
+8984efb8da81: Download complete
+9a39e3f30dcf: Download complete
+02cd91caaa7c: Download complete
+6dc51f8f096d: Download complete
+6dc51f8f096d: Pull complete
+95f73b70c07c: Pull complete
+9a39e3f30dcf: Pull complete
+02cd91caaa7c: Pull complete
+3c4ca5b7c384: Pull complete
+Digest: sha256:4607d0ecf2f44104b7195b94b8e476aa75fb023e2bd88a0b8e979625e4206f86
+Status: Downloaded newer image for localhost:18081/docker/jpopova66/pipeline-lab:latest
+localhost:18081/docker/jpopova66/pipeline-lab:latest
