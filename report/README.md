@@ -77,3 +77,5 @@ Promotion переносит уже собранный образ между с�
 ## Итоговые скриншоты
 
 [Зелёный main](screenshots/final-main-success.png) · [Зелёный v1.0.1](screenshots/final-tag-success.png) · [Compose release](screenshots/release-compose.png) · [Финальное приложение 1.0.1](screenshots/deployed-1.0.1.png)
+
+[Скриншот протокола отката: 4,775 секунды, rebuilt=false](screenshots/rollback-proof.png).
