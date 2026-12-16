@@ -30,6 +30,7 @@ jobs:
     outputs:
       version: ${{ steps.version.outputs.value }}
       image: ghcr.io/jpopova66/pipeline-lab
+      digest: ${{ steps.publish.outputs.digest }}
     steps:
       - uses: actions/checkout@v4
       - name: Application version
@@ -49,7 +50,7 @@ jobs:
           images: ghcr.io/jpopova66/pipeline-lab
           flavor: latest=false
           tags: |
-            type=sha,format=long,prefix=sha-
+            type=sha,format=long,prefix=sha-,suffix=${{ github.ref_type == 'tag' && format('-{0}', github.ref_name) || '' }}
             type=semver,pattern={{version}}
             type=raw,value=latest,enable={{is_default_branch}}
       - name: Build and load for scanning
@@ -66,7 +67,7 @@ jobs:
       - name: Full vulnerability report
         uses: aquasecurity/trivy-action@v0.36.0
         with:
-          image-ref: ghcr.io/jpopova66/pipeline-lab:sha-${{ github.sha }}
+          image-ref: ghcr.io/jpopova66/pipeline-lab:${{ steps.meta.outputs.version }}
           scanners: vuln
           format: json
           output: trivy-full.json
@@ -75,7 +76,7 @@ jobs:
       - name: Gate HIGH and CRITICAL
         uses: aquasecurity/trivy-action@v0.36.0
         with:
-          image-ref: ghcr.io/jpopova66/pipeline-lab:sha-${{ github.sha }}
+          image-ref: ghcr.io/jpopova66/pipeline-lab:${{ steps.meta.outputs.version }}
           scanners: vuln
           format: table
           exit-code: '1'
@@ -95,6 +96,7 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish scanned image
+        id: publish
         uses: docker/build-push-action@v6
         with:
           context: app
@@ -115,11 +117,11 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Pull published commit image
         env:
-          IMAGE: ${{ needs.docker.outputs.image }}:sha-${{ github.sha }}
+          IMAGE: ${{ needs.docker.outputs.image }}@${{ needs.docker.outputs.digest }}
         run: docker pull "$IMAGE"
       - name: Run and check HTTP responses
         env:
-          IMAGE: ${{ needs.docker.outputs.image }}:sha-${{ github.sha }}
+          IMAGE: ${{ needs.docker.outputs.image }}@${{ needs.docker.outputs.digest }}
           EXPECTED_VERSION: ${{ needs.docker.outputs.version }}
         run: |
           set -euo pipefail
